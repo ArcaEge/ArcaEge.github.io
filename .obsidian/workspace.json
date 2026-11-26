@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "208a426fc27befeb",
+        "id": "796bfacbf196c8aa",
         "type": "tabs",
         "children": [
           {
-            "id": "7d8146f34480b4d8",
+            "id": "47be028eb40f2427",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "assets/images/buttons/kai.png"
+                "file": "_interesting/2026-11-26-win4wine.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "kai"
+              "icon": "lucide-file",
+              "title": "2026-11-26-win4wine"
             }
           }
         ]
@@ -140,7 +142,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "assets/images/buttons/kai.png",
+                "file": "_interesting/2026-11-26-win4wine.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,8 +186,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a6546819e1810acb",
+  "active": "47be028eb40f2427",
   "lastOpenFiles": [
+    "_interesting/2026-11-26-win4wine.md",
     "_interesting/2026-09-14-timevault.md",
     "assets/images/buttons/kai.png",
     "_site/readinglist/2026-08-01-the-project-of-software-is-complete.html",
