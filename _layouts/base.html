@@ -59,10 +59,6 @@
       <small>
         The lack of CSS is intentional.<br />
         Best viewed in Firefox.<br />
-        <a href="{{ repository }}">source</a> | build
-        <a href="{{ repository }}/commit/{{ commit_hash }}">
-          <code>{{ commit_hash | slice: 0, 7 }}</code>
-        </a>
       </small>
       <br />
       <a href="https://fedoraproject.org"
@@ -96,6 +92,14 @@
           &ThickSpace;<a href="https://anicetus.dev/webring?action=next">next ></a>
         </small>
       </div>
+      <p>
+        <small>
+          <a href="{{ repository }}">source</a> | build
+          <a href="{{ repository }}/commit/{{ commit_hash }}">
+            <code>{{ commit_hash | slice: 0, 7 }}</code>
+          </a>
+        </small>
+      </p>
     </footer>
   </body>
 </html>
