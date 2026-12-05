@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/vga-playback-asic.md",
+                "file": "_posts/2026-12-05-vga-playback-asic.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "vga-playback-asic"
+              "title": "2026-12-05-vga-playback-asic"
             }
           }
         ]
@@ -142,7 +142,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_posts/vga-playback-asic.md",
+                "file": "_posts/2026-12-05-vga-playback-asic.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,8 +188,10 @@
   },
   "active": "47be028eb40f2427",
   "lastOpenFiles": [
+    "index.md",
+    "_posts/2026-12-05-vga-playback-asic.md",
+    "about.md",
     "_projects/2020-03-17-coronavirus-counter.md",
-    "_posts/vga-playback-asic.md",
     "_interesting/2026-11-26-win4wine.md",
     "hc-magazine-2025.md",
     "_interesting/2026-09-14-timevault.md",
@@ -225,8 +227,6 @@
     "_projects/2025-06-30-day-progress.md",
     "_projects/2023-10-1-pen-plotter.md",
     "assets/images/projects/capacitor-250v.jpg",
-    "assets/images/projects/capacitor-450v.png",
-    "_interesting/2026-05-16-still-alive-on-controller.md",
-    "_interesting/2026-04-22-mc1960.md"
+    "assets/images/projects/capacitor-450v.png"
   ]
 }
