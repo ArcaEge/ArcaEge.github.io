@@ -42,6 +42,14 @@ jobs:
           ruby-version: 3.3
           bundler-cache: true
 
+      - name: Write build metadata
+        run: |
+          mkdir -p _data
+          cat > _data/build.yml <<EOF
+          sha: "${{ github.sha }}"
+          repo_url: "${{ github.server_url }}/${{ github.repository }}"
+          EOF
+
       - name: Build site
         run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
         env:

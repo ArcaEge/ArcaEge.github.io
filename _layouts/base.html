@@ -1,3 +1,5 @@
+{% assign commit_hash = site.data.build.sha %}
+{% assign repository = site.data.build.repo_url %}
 <!doctype html>
 <html lang="en">
   <head>
@@ -57,9 +59,9 @@
       <small>
         The lack of CSS is intentional.<br />
         Best viewed in Firefox.<br />
-        <a href="https://github.com/{{ site.github.repository_nwo }}">source</a> | build
-        <a href="https://github.com/{{ site.github.repository_nwo }}/commit/{{ site.github.build_revision }}">
-          <code>{{ site.github.build_revision | slice: 0, 7 }}</code>
+        <a href="{{ repository }}">source</a> | build
+        <a href="{{ repository }}/commit/{{ commit_hash }}">
+          <code>{{ commit_hash | slice: 0, 7 }}</code>
         </a>
       </small>
       <br />
