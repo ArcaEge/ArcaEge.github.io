@@ -14,9 +14,9 @@
     {%- else -%}
       <title>Arca's site</title>
     {%- endif -%}
-    {%- if page.summary -%}
-      <meta name="description" content="{{ page.summary }}">
-      <meta property="og:description" content="{{ page.summary }}">
+    {%- if page.description -%}
+      <meta name="description" content="{{ page.description }}">
+      <meta property="og:description" content="{{ page.description }}">
     {%- endif -%}
     {%- if page.image -%}
       <meta property="og:image" content="{{ '/assets/images/' | append: page.image | relative_url }}">

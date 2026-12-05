@@ -29,8 +29,8 @@ menu_title: Posts
         <em>{{ post.updated | date: "%b %-d, %Y" }}</em>&ThinSpace;]
       {%- endif -%}
     </p>
-    {%- if post.summary -%}
-      <p>{{ post.summary | newline_to_br | markdownify }}</p>
+    {%- if post.description -%}
+      <p>{{ post.description | newline_to_br | markdownify }}</p>
     {%- endif -%}
   </div>
 {%- endfor -%}
