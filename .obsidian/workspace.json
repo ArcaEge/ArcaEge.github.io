@@ -186,8 +186,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a154b7c0c811e369",
+  "active": "aacd20e1d065b8cb",
   "lastOpenFiles": [
+    "_site/readinglist/2026-12-01-yc-startup-school.html",
+    "_site/interesting/2026-12-03-keybytes.html",
+    "_site/interesting/2026-11-26-win4wine.html",
+    "_site/2026/12/05/vga-playback-asic.html",
+    "_site/2026/12/05",
+    "_site/2026/12",
+    "_site/2026",
+    "_site/assets/images/posts/vga_gds_compressed.jpg",
+    "_site/assets/images/posts",
+    "_site/assets/images/buttons/kai.png",
     "_projects/2025-08-07-picobug.md",
     "_posts/2026-12-05-vga-playback-asic.md",
     "assets/images/posts/vga_gds_compressed.jpg",
@@ -207,13 +217,6 @@
     "assets/images/buttons/kai.png",
     "_site/readinglist/2026-08-01-the-project-of-software-is-complete.html",
     "_site/readinglist/2026-05-19-cognitive-load.html",
-    "_site/readinglist/2026-04-01-is-anybody-else-bored-of-talking-about-ai.html",
-    "_site/readinglist/2026-03-22-being-john-rawls.html",
-    "_site/interesting/2026-09-14-timevault.html",
-    "_site/interesting/2026-07-27-ethernet-switch-asic.html",
-    "_site/interesting/2026-07-25-scanwheel.html",
-    "_site/interesting/2026-06-14-qalculate.html",
-    "_site/interesting/2026-05-16-still-alive-on-controller.html",
     "_site/assets/images/projects/capacitor-250v.jpg",
     "_readinglist/2026-08-01-the-project-of-software-is-complete.md",
     "_interesting/2026-07-27-ethernet-switch-asic.md",
@@ -228,7 +231,6 @@
     "_projects/2025-08-15-ESP32-CNC.md",
     "_projects/2026-01-16-zvs-flyback.md",
     "_projects/2025-10-05-coin3d.md",
-    "_projects/2025-09-20-website.md",
     "assets/images/projects/capacitor-250v.jpg",
     "assets/images/projects/capacitor-450v.png"
   ]
