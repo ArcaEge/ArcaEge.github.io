@@ -19,7 +19,7 @@
       <meta property="og:description" content="{{ page.description }}">
     {%- endif -%}
     {%- if page.image -%}
-      <meta property="og:image" content="{{ '/assets/images/' | append: page.image | relative_url }}">
+      <meta property="og:image" content="{{ site.url | append: '/assets/images/' | append: page.image }}">
     {%- endif -%}
     <meta property="og:site_name" content="Arca's site">
   </head>
