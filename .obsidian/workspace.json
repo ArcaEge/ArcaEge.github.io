@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_interesting/2026-11-26-win4wine.md",
+                "file": "_posts/2026-12-10-vga-playback-asic.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-26-win4wine"
+              "title": "2026-12-10-vga-playback-asic"
             }
           }
         ]
@@ -142,7 +142,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_interesting/2026-11-26-win4wine.md",
+                "file": "_posts/2026-12-10-vga-playback-asic.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,7 +188,10 @@
   },
   "active": "47be028eb40f2427",
   "lastOpenFiles": [
+    "_projects/2020-03-17-coronavirus-counter.md",
+    "_posts/2026-12-10-vga-playback-asic.md",
     "_interesting/2026-11-26-win4wine.md",
+    "hc-magazine-2025.md",
     "_interesting/2026-09-14-timevault.md",
     "assets/images/buttons/kai.png",
     "_site/readinglist/2026-08-01-the-project-of-software-is-complete.html",
@@ -221,12 +224,9 @@
     "_projects/2025-06-30-flappy.md",
     "_projects/2025-06-30-day-progress.md",
     "_projects/2023-10-1-pen-plotter.md",
-    "_projects/2020-03-17-coronavirus-counter.md",
     "assets/images/projects/capacitor-250v.jpg",
     "assets/images/projects/capacitor-450v.png",
     "_interesting/2026-05-16-still-alive-on-controller.md",
-    "_interesting/2026-04-22-mc1960.md",
-    "_interesting/2026-03-28-sslh.md",
-    "_readinglist/2026-03-22-being-john-rawls.md"
+    "_interesting/2026-04-22-mc1960.md"
   ]
 }

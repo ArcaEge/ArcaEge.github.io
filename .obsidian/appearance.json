@@ -1,3 +1,6 @@
 {
-  "showRibbon": true
+  "showRibbon": true,
+  "cssTheme": "Flexoki",
+  "accentColor": "",
+  "theme": "system"
 }
