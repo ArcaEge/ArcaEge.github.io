@@ -2,12 +2,10 @@
 layout: base
 menu_title: Home
 ---
+# Welcome
 
-# Home
+I'm Arca, maker of contraptions that hopefully don't go boom
 
-Hello! Welcome to my corner of the internet, hopefully you find it interesting.
-
-- [View projects I've done]({% link projects.html %})
-- [Go to the about page]({% link posts.html %}) to learn more about me and this site
+- [View projects I've made]({% link projects.html %})
 - [Read some of my posts]({% link posts.html %})
-- Visit my collection of [interesting things from across the internet]({% link interesting.html %})
+- Visit my truly exquisite collection of [interesting things from across the internet]({% link interesting.html %})

@@ -4,11 +4,23 @@
     <!-- Hi :D -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Arca's site</title>
     {%- if page.requires_syntax_highlighting -%}
-    <!-- Tiny bit of CSS for syntax highlighting, only loaded because this specific page has syntax highlighted code -->
-    <link rel="stylesheet" href="{% link assets/syntax-highlight.css %}" />
+      <!-- Tiny bit of CSS for syntax highlighting, only loaded because this specific page has syntax highlighted code -->
+      <link rel="stylesheet" href="{% link assets/syntax-highlight.css %}" />
     {%- endif -%} {%- feed_meta -%}
+    {%- if page.title -%}
+      <meta property="og:title" content="{{ page.title }}">
+      <title>{{ page.title }} | Arca's site</title>
+    {%- else -%}
+      <title>Arca's site</title>
+    {%- endif -%}
+    {%- if page.summary -%}
+      <meta name="description" content="{{ page.summary }}">
+      <meta property="og:description" content="{{ page.summary }}">
+    {%- endif -%}
+    {%- if page.image -%}
+      <meta property="og:image" content="{{ '/assets/images/' | append: page.image | relative_url }}">
+    {%- endif -%}
   </head>
 
   <body>
