@@ -2,7 +2,7 @@
 layout: post
 title: VGA video playback ASIC
 description: Making an ASIC to play Bad Apple over VGA
-updated: 2026-12-05
+updated: 2026-12-16
 image: posts/vga_gds_compressed.jpg
 ---
 
