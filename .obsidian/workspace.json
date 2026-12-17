@@ -15,7 +15,7 @@
               "state": {
                 "file": "_posts/2026-12-05-vga-playback-asic.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "2026-12-05-vga-playback-asic"
