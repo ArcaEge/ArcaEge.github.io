@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_posts/2026-12-05-vga-playback-asic.md",
+                "file": "_readinglist/2026-12-30-end-of-an-era.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "2026-12-05-vga-playback-asic"
+              "title": "2026-12-30-end-of-an-era"
             }
           }
         ]
@@ -142,7 +142,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_posts/2026-12-05-vga-playback-asic.md",
+                "file": "_readinglist/2026-12-30-end-of-an-era.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,6 +188,9 @@
   },
   "active": "a154b7c0c811e369",
   "lastOpenFiles": [
+    "_posts/2026-12-05-vga-playback-asic.md",
+    "_readinglist/2026-12-30-end-of-an-era.md",
+    "_readinglist/Untitled.md",
     "_projects/2026-07-29-creakwork12.md",
     "_projects/2023-10-1-pen-plotter.md",
     "_projects/2020-03-17-coronavirus-counter.md",
@@ -199,7 +202,6 @@
     "_projects/2026-05-13-capacitor-450v.md",
     "_projects/2025-10-05-coin3d.md",
     "_projects/2025-08-07-picobug.md",
-    "_posts/2026-12-05-vga-playback-asic.md",
     "assets/images/posts/vga-playback-asic/die.png",
     "assets/images/posts/vga-playback-asic",
     "_site/readinglist/2026-12-01-yc-startup-school.html",
@@ -230,8 +232,6 @@
     "_readinglist/2026-08-01-the-project-of-software-is-complete.md",
     "_interesting/2026-07-27-ethernet-switch-asic.md",
     "_interesting/2026-07-25-scanwheel.md",
-    "_interesting/2026-06-14-qalculate.md",
-    "_projects/2025-11-30-construct.md",
     "assets/images/projects/capacitor-250v.jpg",
     "assets/images/projects/capacitor-450v.png"
   ]

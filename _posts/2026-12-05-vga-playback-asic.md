@@ -13,7 +13,6 @@ Now that's cool but aren't ASICs, like, really frickin expensive? Only kind of. 
 
 <img src="{% link assets/images/posts/vga-playback-asic/die.png %}" alt="tile hierarchy" width="800"/>
 
-
 As for the manufacturing process, the chip is designed for the Global Foundries 180nm GF180MCU node.
 
 Rest of the writeup is coming soon! for now the repo is [here](https://github.com/ArcaEge/vga-playback-asic)
